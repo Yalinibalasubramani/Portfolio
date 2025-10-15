@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yalini Balasubramani | Portfolio</title>
+  <link rel="stylesheet" href="portfolio.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+  />
+</head>
+<body>
+
+  <div id="balloon-container">
+    <div class="balloon red"></div>
+    <div class="balloon blue"></div>
+    <div class="balloon green"></div>
+    <div class="balloon pink"></div>
+  </div>
+
+
+  <header class="navbar">
+    <div class="logo">Yalini<span> Balasubramani</span></div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1 class="typewriter">Hello, I'm <span>Yalini</span></h1>
+      <p>A Computer Science Engineer passionate about learning, innovation & growth.</p>
+      <a href="#contact" class="btn">Get in Touch</a>
+      <a href="Resume%20july%202025.pdf" class="btn" target="_blank">Open Resume</a>
+    </div>
+    <div class="hero-image">
+      <img src="https://i.pinimg.com/736x/7a/3f/e5/7a3fe58c82ba0a98f67fe30cac2e1d3d.jpg" alt="Yalini" />
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I am pursuing my B.E in Computer Science and Engineering at
+      <b>Sri Krishna College of Engineering and Technology, Coimbatore</b> (2022–Present)
+      with a CGPA of 8.65. I am a goal-oriented individual who loves to learn, collaborate,
+      and innovate to make meaningful contributions in the world of technology.
+    </p>
+  </section>
+
+  
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <div class="skill-columns">
+      <div>
+        <h3>Technical Skills</h3>
+        <ul>
+          <li>C++, Java</li>
+          <li>HTML, CSS, React.js</li>
+          <li>MySQL, AWS</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Professional Skills</h3>
+        <ul>
+          <li>Problem Solving</li>
+          <li>Communication</li>
+          <li>Creativity</li>
+          <li>Teamwork</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project-container">
+      <div class="project-card">
+        <img src="http://www.rockitfish.co.uk/images-casestudies/colconf/conference-organisers.jpg" alt="Corporate Event Management" />
+        <h3>Corporate Event Management</h3>
+        <p>Full-stack event management system using ReactJS and MySQL.</p>
+      </div>
+      <div class="project-card">
+        <img src="https://images.squarespace-cdn.com/content/v1/5e949a92e17d55230cd1d44f/9043d1a2-e855-48bf-8db9-0cee7b94b1eb/VisionPro.png" alt="JotDown App" />
+        <h3>JotDown Notes App</h3>
+        <p>Feature-rich note-taking app with efficient note creation & organization.</p>
+      </div>
+      <div class="project-card">
+        <img src="https://i.pinimg.com/564x/93/12/ed/9312eda4c17a3f283c0d5b0c91d452ea.jpg" alt="Insurance Portal" />
+        <h3>Online Life Insurance Portal</h3>
+        <p>Responsive web app for viewing, applying, and claiming insurance plans.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="certificates" class="certificates">
+    <h2>Certificates & Achievements</h2>
+    <ul>
+      <li><strong>AWS Certified Cloud Practitioner</strong> (Mar 2025 – Mar 2028)</li>
+      <li><strong>NPTEL:</strong> Ethics in Engineering Practice</li>
+      <li><strong>NPTEL:</strong> Soft Skill Development</li>
+      <li><strong>Achievement:</strong> IdeaFest Winner</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <div class="contact-info">
+      <p><i class="fa fa-envelope"></i> yalinibalu2022@gmail.com</p>
+      <p><i class="fa fa-phone"></i> 73970 85054</p>
+      <p><i class="fa fa-map-marker"></i> Tiruppur, India</p>
+      <div class="social">
+        <a href="https://www.linkedin.com/in/yalini-balasubramani-054549258/"><i class="fa fa-linkedin"></i></a>
+        <a href="https://github.com/Yalinibalasubramani"><i class="fa fa-github"></i></a>
+      </div>
+    </div>
+  </section>
+
+
+  <button id="backToTop" title="Back to top">↑</button>
+
+ 
+  <footer class="footer">
+    <p>© 2025 Yalini Balasubramani | Designed with ❤️</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener("click", function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute("href")).scrollIntoView({
+          behavior: "smooth",
+        });
+      });
+    });
+
+    const btn = document.getElementById("backToTop");
+    window.onscroll = () => {
+      btn.style.display = window.scrollY > 200 ? "block" : "none";
+    };
+    btn.onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
+
+
+    setTimeout(() => {
+      document.getElementById("balloon-container").style.display = "none";
+    }, 4500);
+  </script>
+</body>
+</html>
